@@ -387,7 +387,8 @@ Deadman-Switch/
 ## `main.py`
 
 The main entry point of the application.
-## Setup\nPython 3.12 version required
+## Setup 
+Python 3.12 & 3.13 version required
 ```text
 main.py
    ↓
